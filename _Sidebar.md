@@ -1,0 +1,1 @@
+https://github.com/appveyor/website.wiki.git
